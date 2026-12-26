@@ -38,7 +38,7 @@ Free, no account required. This is a beta decision-support tool, not professiona
 
 **Clearer ChatGPT histories, less repetitive work.**
 
-A Chrome extension for selecting and batch archiving or deleting conversations currently loaded in the ChatGPT sidebar. It uses ChatGPT's own controls, requires explicit confirmation for deletion, and stops if it cannot safely identify a menu.
+A Chrome extension for selecting and batch archiving or deleting conversations currently loaded in the ChatGPT sidebar. It uses ChatGPT's own controls, requires explicit confirmation for deletion, and is designed to stop if it cannot identify a menu. Additional safeguards are undergoing testing.
 
 <p align="center">
   <a href="https://github.com/ops-by-amber/chat-cleaner-free-beta">
@@ -46,9 +46,9 @@ A Chrome extension for selecting and batch archiving or deleting conversations c
   </a>
 </p>
 
-**[Get the free beta](https://github.com/ops-by-amber/chat-cleaner-free-beta)** · [Install instructions](https://github.com/ops-by-amber/chat-cleaner-free-beta/blob/main/INSTALL.md) · [Report an issue](https://github.com/ops-by-amber/chat-cleaner-free-beta/issues/new)
+**[Beta project & feedback](https://github.com/ops-by-amber/chat-cleaner-free-beta)** · [Install instructions](https://github.com/ops-by-amber/chat-cleaner-free-beta/blob/main/INSTALL.md) · [Report an issue](https://github.com/ops-by-amber/chat-cleaner-free-beta/issues/new)
 
-Independent beta, not affiliated with OpenAI. Manual installation requires Chrome Developer Mode. Try it on a disposable chat first; deletion cannot be undone.
+Independent beta, not affiliated with OpenAI. Manual installation requires Chrome Developer Mode. Safety review in progress: use native ChatGPT controls for important conversations and test only with disposable chats. Deletion cannot be undone.
 
 ## Selected portfolio work
 
@@ -61,7 +61,7 @@ Beyond my public software projects, I design practical systems for people and wo
 | AI adoption measurement | Simulated 12-week dashboard distinguishing activation from useful, sustained adoption |
 | Responsible AI governance | Acceptable-use guidance and employee/manager decision support |
 
-**[Explore the complete portfolio](https://amber-boudreau-ai-portfolio.floot.app/)** for case studies, workplace implementation examples, experience, education and my resume.
+**[Explore the complete portfolio](https://amber-boudreau-ai-portfolio.floot.app/)** for case studies, workplace implementation examples, experience, education and my resume. [Portfolio repository](https://github.com/ops-by-amber/amber-ai-portfolio).
 
 ## What I care about
 
