@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="312" viewBox="0 0 1200 312" role="img" aria-labelledby="title desc">
+<title id="title">Amber Boudreau | Ops by Amber</title>
+<desc id="desc">A dark slate and teal banner with a branching workflow motif. Human-centred technology, practical tools and thoughtful automation.</desc>
+<rect width="1200" height="312" rx="24" fill="#13242d"/>
+<rect x="1" y="1" width="1198" height="310" rx="23" fill="none" stroke="#34535c" stroke-width="2"/>
+<path d="M0 24Q0 0 24 0H29V312H24Q0 312 0 288Z" fill="#62bec8"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="62" y="68" font-weight="700" font-size="21" letter-spacing="4" fill="#62bec8">OPS BY AMBER</text>
+<text x="57" y="150" font-weight="700" font-size="69" letter-spacing="-2" fill="#f4f7f7">Amber Boudreau</text>
+<text x="62" y="201" font-weight="400" font-size="29" fill="#d8e5e7">Human-centred tools. Thoughtful automation.</text>
+<text x="62" y="252" font-weight="400" font-size="21" fill="#a6c2c7">AI enablement   /   Workflow design   /   Product development</text>
+</g>
+<g stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M911 62V116L872 155L911 194V250" stroke="#335a64" stroke-width="2"/>
+<path d="M1082 62V116L1121 155L1082 194V250" stroke="#335a64" stroke-width="2"/>
+<path d="M911 116H963L997 82L1031 116H1082M872 155H949M1045 155H1121M911 194H963L997 228L1031 194H1082" stroke="#456c74" stroke-width="3"/>
+<rect x="949" y="107" width="96" height="96" rx="16" stroke="#62bec8" stroke-width="3" transform="rotate(45 997 155)" fill="#1c3942"/>
+<path d="M976 155L990 169L1020 139" stroke="#bbf0ed" stroke-width="10"/>
+</g>
+<g fill="#62bec8"><circle cx="911" cy="62" r="8"/><circle cx="1082" cy="62" r="8"/><circle cx="872" cy="155" r="7"/><circle cx="1121" cy="155" r="7"/><circle cx="911" cy="250" r="8"/><circle cx="1082" cy="250" r="8"/></g>
+</svg>
