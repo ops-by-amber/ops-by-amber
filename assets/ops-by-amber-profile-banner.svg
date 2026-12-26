@@ -1,10 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="312" viewBox="0 0 1200 312" role="img" aria-labelledby="title desc">
   <title id="title">Amber Boudreau | Ops by Amber</title>
-  <desc id="desc">Charcoal and silver banner with restrained amber accents and a geometric A inspired by connected decision paths. Human-centred tools. Thoughtful automation.</desc>
+  <desc id="desc">Charcoal and silver banner with restrained amber accents and subtle abstract technical linework. Human-centred tools. Thoughtful automation.</desc>
   <defs>
     <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#202329"/>
       <stop offset="1" stop-color="#15171B"/>
+    </linearGradient>
+    <clipPath id="inside"><rect x="2" y="2" width="1196" height="308" rx="20"/></clipPath>
+    <linearGradient id="trace" gradientUnits="userSpaceOnUse" x1="830" y1="0" x2="1200" y2="0">
+      <stop offset="0" stop-color="#5C6068" stop-opacity="0"/>
+      <stop offset=".4" stop-color="#5C6068" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#777B83" stop-opacity=".5"/>
+    </linearGradient>
+    <linearGradient id="amberTrace" gradientUnits="userSpaceOnUse" x1="850" y1="0" x2="1200" y2="0">
+      <stop offset="0" stop-color="#B89A6A" stop-opacity="0"/>
+      <stop offset=".55" stop-color="#B89A6A" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#B89A6A" stop-opacity=".28"/>
     </linearGradient>
   </defs>
   <rect width="1200" height="312" rx="22" fill="url(#surface)"/>
@@ -16,25 +27,15 @@
     <text x="64" y="202" fill="#D9DBDE" font-size="30">Human-centred tools. Thoughtful automation.</text>
     <text x="64" y="257" fill="#B7BAC0" font-size="22">AI enablement  /  Workflow design  /  Product development</text>
   </g>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M1000 34h102q27 0 27 27v189q0 27-27 27H913q-27 0-27-27v-98" stroke="#373B42" stroke-width="2"/>
-    <path d="M918 230L1005 61l87 169" stroke="#D5D7DA" stroke-width="9"/>
-    <path d="M953 163h104" stroke="#B89A6A" stroke-width="7"/>
-    <path d="M953 163h-42l-24-24h-29M1057 163h38l24-24h30" stroke="#72716C" stroke-width="2"/>
-    <path d="M1005 61V37M918 230l-19 35M1092 230l19 35" stroke="#72716C" stroke-width="2"/>
-  </g>
-  <g fill="#1B1D22" stroke="#B89A6A" stroke-width="4">
-    <circle cx="1005" cy="61" r="8"/>
-    <circle cx="918" cy="230" r="8"/>
-    <circle cx="1092" cy="230" r="8"/>
-    <circle cx="953" cy="163" r="6"/>
-    <circle cx="1057" cy="163" r="6"/>
-  </g>
-  <g fill="#8B8F95">
-    <circle cx="858" cy="139" r="3.5"/>
-    <circle cx="1149" cy="139" r="3.5"/>
-    <circle cx="1005" cy="37" r="3.5"/>
-    <circle cx="899" cy="265" r="3.5"/>
-    <circle cx="1111" cy="265" r="3.5"/>
+  <g clip-path="url(#inside)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="url(#trace)" stroke-width="1.8">
+      <path d="M830 312L923 219Q933 209 947 209H1000Q1014 209 1024 199L1239 -16"/>
+      <path d="M869 312L947 234Q957 224 971 224H1024Q1038 224 1048 214L1278 -16"/>
+      <path d="M908 312L971 249Q981 239 995 239H1048Q1062 239 1072 229L1317 -16"/>
+      <path d="M947 312L995 264Q1005 254 1019 254H1072Q1086 254 1096 244L1356 -16"/>
+      <path d="M986 312L1019 279Q1029 269 1043 269H1096Q1110 269 1120 259L1395 -16"/>
+    </g>
+    <path d="M849 312L935 226Q945 216 959 216H1012Q1026 216 1036 206L1258 -16" stroke="url(#amberTrace)" stroke-width="2"/>
+    <path d="M1048 214l12 -12m25 -25 24 -24" stroke="#74716B" stroke-width="2.5" opacity=".7"/>
   </g>
 </svg>
