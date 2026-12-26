@@ -1,59 +1,77 @@
-# Ops by Amber
+<p align="center">
+  <img src="./assets/ops-by-amber-profile-banner.svg" alt="Amber Boudreau — Ops by Amber. Human-centred tools. Thoughtful automation." width="1200">
+</p>
 
-I build practical AI-enabled workflows, training resources and browser tools that make complex or repetitive work easier to manage. My focus is **AI adoption and enablement, human-centred change, workflow improvement and responsible implementation**.
+<p align="center">
+  <strong><a href="https://amber-boudreau-ai-portfolio.floot.app/">View my portfolio</a> &nbsp; | &nbsp; <a href="https://www.linkedin.com/in/amber-boudreau-1907a2319/">Connect on LinkedIn</a> &nbsp; | &nbsp; <a href="https://decision-engine-574z.onrender.com/">Try Decision Engine</a></strong>
+</p>
 
-## Professional portfolio — AI Adoption & Enablement
+## Hi, I'm Amber.
 
-**[View my AI portfolio](https://amber-boudreau-ai-portfolio.floot.app/)**
+I combine a background in **psychology, technical support, facilitation and operations** with practical software design. I build tools that make complicated or repetitive work more understandable, manageable and safe.
 
-Selected work includes:
-- **AI-assisted customer inquiry workflow:** structured intake for a small cleaning business, with human review for safety, scope and pricing.
-- **Practical AI at Work:** a beginner employee training session on prompts, verification, privacy and appropriate human judgment.
-- **AI adoption measurement:** a simulated 12-week dashboard distinguishing activation from useful, sustained adoption.
-- **Responsible AI governance:** an acceptable-use and decision-support kit for employees and managers.
+My focus is AI adoption and enablement, workflow improvement, human-centred design and responsible implementation. I use AI where it adds value, and straightforward logic where it makes more sense.
 
-The portfolio also covers my experience, education, implementation examples and resume.
+I'm open to remote Canadian roles in AI adoption, enablement, training, workflow improvement and change enablement.
 
-## Featured build — Decision Engine
+## Featured projects
 
-**[Try the live Decision Engine beta](https://decision-engine-574z.onrender.com/)** — free, no account required.
+### Decision Engine — public beta
 
-Decision Engine helps people compare difficult choices through transparent weighted scoring, known facts, unknown variables, and non-negotiable requirements. It keeps decision content in the browser and treats hesitation as context rather than automatically weighting emotions. Scores reflect user-entered priorities, not probabilities of success.
+**Make difficult choices clearer.**
 
-[Portfolio case study](https://amber-boudreau-ai-portfolio.floot.app/#decision-engine) · [Public GitHub project & feedback](https://github.com/ops-by-amber/decision-engine-beta) · [Scoring methodology](https://github.com/ops-by-amber/decision-engine-beta/blob/main/docs/SCORING.md)
+A free browser-based decision support tool that compares options using transparent mathematical scoring, known facts, unknowns and non-negotiable requirements. It makes uncertainty visible, keeps decision content in the browser and treats hesitation as context without automatically weighting emotions.
 
 <p align="center">
   <a href="https://decision-engine-574z.onrender.com/">
-    <img src="https://raw.githubusercontent.com/ops-by-amber/decision-engine-beta/main/docs/decision-engine-social-preview.jpg" width="760" alt="Decision Engine public beta preview showing a fictional job-offer comparison, weighted fit, and a blocked option">
+    <img src="https://raw.githubusercontent.com/ops-by-amber/decision-engine-beta/main/docs/decision-engine-social-preview.jpg" width="720" alt="Actual Decision Engine beta example showing weighted fit scores, a conditional leader, and a blocked choice">
   </a>
 </p>
 
-> **Public beta:** Decision support, not professional advice or a guarantee of outcomes. Application source code is not published in the public feedback repository.
+**[Try the live app](https://decision-engine-574z.onrender.com/)** · [Project & feedback](https://github.com/ops-by-amber/decision-engine-beta) · [How the scoring works](https://github.com/ops-by-amber/decision-engine-beta/blob/main/docs/SCORING.md) · [Portfolio case study](https://amber-boudreau-ai-portfolio.floot.app/#decision-engine)
 
-## Featured build — Chat Cleaner Free Beta
-
-**Select multiple ChatGPT conversations using checkboxes, then archive or delete your selection in a batch.**
-
-Chat Cleaner is a free Chrome extension for conversations currently loaded in the ChatGPT sidebar. It uses ChatGPT's own controls, asks for confirmation before deletion, and stops if it cannot safely identify a menu.
-
-**[Download the free beta](https://github.com/ops-by-amber/chat-cleaner-free-beta)** · [Install instructions](https://github.com/ops-by-amber/chat-cleaner-free-beta/blob/main/INSTALL.md) · [Report an issue](https://github.com/ops-by-amber/chat-cleaner-free-beta/issues/new)
-
-<p align="center">
-  <a href="https://github.com/ops-by-amber/chat-cleaner-free-beta">
-    <img src="https://raw.githubusercontent.com/ops-by-amber/chat-cleaner-free-beta/main/assets/chat-cleaner-v1.6.6-preview.svg" width="760" alt="Illustrative Chat Cleaner sidebar and full control panel, with fictional chats and no clipped edges">
-  </a>
-</p>
-
-> **Beta software:** Manual installation requires Chrome Developer Mode. Try it on a disposable chat first; deletion cannot be undone. This project is independent of OpenAI.
-
-## Interests
-
-Human-centred AI enablement · Training & facilitation · Process mapping · Automation · Documentation · Practical, privacy-conscious product design
-
-## Connect
-
-Explore my [professional portfolio](https://amber-boudreau-ai-portfolio.floot.app/) or share feedback on [Decision Engine](https://github.com/ops-by-amber/decision-engine-beta/issues) and [Chat Cleaner](https://github.com/ops-by-amber/chat-cleaner-free-beta/issues). Please don't include private decision or conversation content in public reports.
+Free, no account required. This is a beta decision-support tool, not professional advice or a prediction of outcomes. The public repository is a feedback and documentation hub; application source code is not published there.
 
 ---
 
-*Small tools. Clear controls. Less repetitive work.*
+### Chat Cleaner — free beta
+
+**Clearer ChatGPT histories, less repetitive work.**
+
+A Chrome extension for selecting and batch archiving or deleting conversations currently loaded in the ChatGPT sidebar. It uses ChatGPT's own controls, requires explicit confirmation for deletion, and stops if it cannot safely identify a menu.
+
+<p align="center">
+  <a href="https://github.com/ops-by-amber/chat-cleaner-free-beta">
+    <img src="https://raw.githubusercontent.com/ops-by-amber/chat-cleaner-free-beta/main/assets/chat-cleaner-v1.6.6-preview.svg" width="720" alt="Illustrative Chat Cleaner sidebar, conversation selection and controls, using fictional chats">
+  </a>
+</p>
+
+**[Get the free beta](https://github.com/ops-by-amber/chat-cleaner-free-beta)** · [Install instructions](https://github.com/ops-by-amber/chat-cleaner-free-beta/blob/main/INSTALL.md) · [Report an issue](https://github.com/ops-by-amber/chat-cleaner-free-beta/issues/new)
+
+Independent beta, not affiliated with OpenAI. Manual installation requires Chrome Developer Mode. Try it on a disposable chat first; deletion cannot be undone.
+
+## Selected portfolio work
+
+Beyond my public software projects, I design practical systems for people and workplaces.
+
+| Case study | Focus |
+| --- | --- |
+| AI-assisted customer inquiry workflow | Structured intake, with human review for safety, scope and pricing |
+| Practical AI at Work | Beginner employee training on prompting, verification and privacy |
+| AI adoption measurement | Simulated 12-week dashboard distinguishing activation from useful, sustained adoption |
+| Responsible AI governance | Acceptable-use guidance and employee/manager decision support |
+
+**[Explore the complete portfolio](https://amber-boudreau-ai-portfolio.floot.app/)** for case studies, workplace implementation examples, experience, education and my resume.
+
+## What I care about
+
+- AI adoption and employee enablement
+- Human-centred design, training and facilitation
+- Process mapping, documentation and practical automation
+- Privacy, clear controls and responsible use of technology
+
+## Let's connect
+
+If you've tried one of my tools, I'd genuinely appreciate your feedback. You can find me on [LinkedIn](https://www.linkedin.com/in/amber-boudreau-1907a2319/) or share a suggestion through [Decision Engine issues](https://github.com/ops-by-amber/decision-engine-beta/issues) or [Chat Cleaner issues](https://github.com/ops-by-amber/chat-cleaner-free-beta/issues). Please use fictional or anonymized examples rather than sensitive decision or conversation content.
+
+<p align="center"><em>Small tools. Clear controls. Less repetitive work.</em></p>
