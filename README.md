@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/ops-by-amber-profile-banner.svg" alt="Amber Boudreau — Ops by Amber. Human-centred tools. Thoughtful automation." width="1200">
+  <img src="./assets/ops-by-amber-profile-banner.svg" alt="Amber Boudreau — Ops by Amber. I like making complicated things easier." width="1200">
 </p>
 
 <p align="center">
@@ -8,19 +8,19 @@
 
 ## Hi, I'm Amber.
 
-I combine a background in **psychology, technical support, facilitation and operations** with practical software design. I build tools that make complicated or repetitive work more understandable, manageable and safe.
+I get an enormous sense of satisfaction when my ideas come to fruition, especially when they're actually useful to other people. A lot of my projects start with me thinking, "There has to be a better way to do this."
 
-My focus is AI adoption and enablement, workflow improvement, human-centred design and responsible implementation. I use AI where it adds value, and straightforward logic where it makes more sense.
+My background is in psychology, technical support, facilitation and operations. I'm interested in how people make decisions, how they work and why some processes are so much more complicated than they need to be.
 
-I'm open to remote Canadian roles in AI adoption, enablement, training, workflow improvement and change enablement.
+I'm a big fan of AI and automation, but I don't think everything needs AI. If straightforward logic does the job, I'd rather use that.
 
 ## Featured projects
 
 ### Decision Engine — public beta
 
-**Make difficult choices clearer.**
+I wanted to build something that would help people look at difficult decisions a little more objectively.
 
-A free browser-based decision support tool that compares options using transparent mathematical scoring, known facts, unknowns and non-negotiable requirements. It makes uncertainty visible, keeps decision content in the browser and treats hesitation as context without automatically weighting emotions.
+You enter your options, what matters to you, what you know and what you don't. Decision Engine uses weighted mathematical scoring to compare the options and shows you what information is still missing. If something is non-negotiable, a high score can't override it. You can also explain what's making you hesitate without having those feelings automatically change your score.
 
 <p align="center">
   <a href="https://decision-engine-574z.onrender.com/">
@@ -30,15 +30,15 @@ A free browser-based decision support tool that compares options using transpare
 
 **[Try the live app](https://decision-engine-574z.onrender.com/)** · [Project & feedback](https://github.com/ops-by-amber/decision-engine-beta) · [How the scoring works](https://github.com/ops-by-amber/decision-engine-beta/blob/main/docs/SCORING.md) · [Portfolio case study](https://amber-boudreau-ai-portfolio.floot.app/#decision-engine)
 
-Free, no account required. This is a beta decision-support tool, not professional advice or a prediction of outcomes. The public repository is a feedback and documentation hub; application source code is not published there.
+It's free, you don't need an account, and your decision content stays in your browser. It's still a beta and it's meant to help you think through a decision, not make it for you, predict what will happen or replace professional advice. The GitHub repo is for documentation and feedback; the app's source code is private.
 
 ---
 
 ### Chat Cleaner — free beta
 
-**Clearer ChatGPT histories, less repetitive work.**
+Cleaning up a long ChatGPT history one conversation at a time is unnecessarily tedious. Chat Cleaner is a Chrome extension that lets you select multiple conversations currently loaded in the sidebar and archive or delete them together.
 
-A Chrome extension for selecting and batch archiving or deleting conversations currently loaded in the ChatGPT sidebar. It uses ChatGPT's own controls, requires explicit confirmation for deletion, and is designed to stop if it cannot identify a menu. Additional safeguards are undergoing testing.
+It uses ChatGPT's own controls, asks for explicit confirmation before deleting and is designed to stop if it can't identify the right menu. I'm still testing additional safeguards.
 
 <p align="center">
   <a href="https://github.com/ops-by-amber/chat-cleaner-free-beta">
@@ -48,30 +48,23 @@ A Chrome extension for selecting and batch archiving or deleting conversations c
 
 **[Beta project & feedback](https://github.com/ops-by-amber/chat-cleaner-free-beta)** · [Install instructions](https://github.com/ops-by-amber/chat-cleaner-free-beta/blob/main/INSTALL.md) · [Report an issue](https://github.com/ops-by-amber/chat-cleaner-free-beta/issues/new)
 
-Independent beta, not affiliated with OpenAI. Manual installation requires Chrome Developer Mode. Safety review in progress: use native ChatGPT controls for important conversations and test only with disposable chats. Deletion cannot be undone.
+This is an independent beta, not affiliated with OpenAI. You'll need Chrome Developer Mode to install it manually. While the safety review is still in progress, please test only on conversations you don't need and use ChatGPT's own controls for important conversations. Once a conversation is deleted, it can't be recovered.
 
-## Selected portfolio work
+## A few other things I've worked on
 
-Beyond my public software projects, I design practical systems for people and workplaces.
+I also have a portfolio of examples showing how I'd approach AI adoption and process improvement in the workplace:
 
-| Case study | Focus |
-| --- | --- |
-| AI-assisted customer inquiry workflow | Structured intake, with human review for safety, scope and pricing |
-| Practical AI at Work | Beginner employee training on prompting, verification and privacy |
-| AI adoption measurement | Simulated 12-week dashboard distinguishing activation from useful, sustained adoption |
-| Responsible AI governance | Acceptable-use guidance and employee/manager decision support |
+- **AI-assisted customer inquiry workflow:** organizing incoming requests while keeping a person involved in decisions about safety, scope and pricing.
+- **Practical AI at Work:** beginner training on getting useful answers from AI, checking those answers and protecting private information.
+- **AI adoption measurement:** a simulated 12-week dashboard looking at whether people are actually getting value from AI, not just whether they're using it.
+- **Responsible AI governance:** helping employees and managers work out when it's appropriate to use AI and when it isn't.
 
-**[Explore the complete portfolio](https://amber-boudreau-ai-portfolio.floot.app/)** for case studies, workplace implementation examples, experience, education and my resume. [Portfolio repository](https://github.com/ops-by-amber/amber-ai-portfolio).
-
-## What I care about
-
-- AI adoption and employee enablement
-- Human-centred design, training and facilitation
-- Process mapping, documentation and practical automation
-- Privacy, clear controls and responsible use of technology
+[My full portfolio](https://amber-boudreau-ai-portfolio.floot.app/) includes the case studies, my experience, education and resume. You can also find the [portfolio repository](https://github.com/ops-by-amber/amber-ai-portfolio) here on GitHub.
 
 ## Let's connect
 
-If you've tried one of my tools, I'd genuinely appreciate your feedback. You can find me on [LinkedIn](https://www.linkedin.com/in/amber-boudreau-1907a2319/) or share a suggestion through [Decision Engine issues](https://github.com/ops-by-amber/decision-engine-beta/issues) or [Chat Cleaner issues](https://github.com/ops-by-amber/chat-cleaner-free-beta/issues). Please use fictional or anonymized examples rather than sensitive decision or conversation content.
+I'm interested in seeing what other people are building, particularly if it solves a problem I've never thought about.
 
-<p align="center"><em>Small tools. Clear controls. Less repetitive work.</em></p>
+If you try one of my tools, I'd love to hear what you think. Especially if something doesn't make sense, doesn't work or is more complicated than it needs to be. Honest feedback is far more useful to me than polite feedback.
+
+You can reach me on [LinkedIn](https://www.linkedin.com/in/amber-boudreau-1907a2319/) or leave feedback through [Decision Engine issues](https://github.com/ops-by-amber/decision-engine-beta/issues) or [Chat Cleaner issues](https://github.com/ops-by-amber/chat-cleaner-free-beta/issues). Please use fictional or anonymized examples instead of sharing sensitive decisions or conversation content.

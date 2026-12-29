@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="312" viewBox="0 0 1200 312" role="img" aria-labelledby="title desc">
   <title id="title">Amber Boudreau | Ops by Amber</title>
-  <desc id="desc">Charcoal and silver banner with restrained amber accents and subtle abstract technical linework. Human-centred tools. Thoughtful automation.</desc>
+  <desc id="desc">Charcoal and silver banner with restrained amber accents and subtle abstract technical linework. I like making complicated things easier.</desc>
   <defs>
     <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#202329"/>
@@ -24,8 +24,8 @@
     <rect x="64" y="51" width="30" height="3" rx="1.5" fill="#B89A6A"/>
     <text x="108" y="60" fill="#C6AC82" font-size="21" font-weight="700" letter-spacing="4">OPS BY AMBER</text>
     <text x="60" y="148" fill="#F0F0F1" font-size="72" font-weight="700" letter-spacing="-2.2">Amber Boudreau</text>
-    <text x="64" y="202" fill="#D9DBDE" font-size="30">Human-centred tools. Thoughtful automation.</text>
-    <text x="64" y="257" fill="#B7BAC0" font-size="22">AI enablement  /  Workflow design  /  Product development</text>
+    <text x="64" y="202" fill="#D9DBDE" font-size="30">I like making complicated things easier.</text>
+    <text x="64" y="257" fill="#B7BAC0" font-size="22">AI adoption  /  Workflow design  /  Decision support</text>
   </g>
   <g clip-path="url(#inside)" fill="none" stroke-linecap="round" stroke-linejoin="round">
     <g stroke="url(#trace)" stroke-width="1.8">
